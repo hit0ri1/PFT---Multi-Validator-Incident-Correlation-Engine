@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Incident Correlation Report",
+  "type": "object",
+  "required": [
+    "schema_family",
+    "schema_version",
+    "scenario_id",
+    "window_count",
+    "incident_windows",
+    "window_kind_histogram"
+  ],
+  "properties": {
+    "schema_family": { "const": "pft.multi_validator_incident_correlation" },
+    "schema_version": { "type": "string" },
+    "scenario_id": { "type": "string" },
+    "incident_windows": { "type": "array", "items": { "type": "object" } }
+  }
+}

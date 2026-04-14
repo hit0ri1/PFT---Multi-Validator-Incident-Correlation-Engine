@@ -1,0 +1,109 @@
+{
+  "schema_family": "pft.multi_validator_incident_correlation_summary",
+  "schema_version": "1.0",
+  "generated_at": "2026-04-14T10:41:21+00:00",
+  "reports": [
+    {
+      "schema_family": "pft.multi_validator_incident_correlation",
+      "schema_version": "1.0",
+      "generated_at": "2026-04-14T10:41:21+00:00",
+      "toolkit_name": "pft-multi-validator-incident-correlation-engine",
+      "toolkit_version": "0.1.0",
+      "run_id": "demo-002",
+      "scenario_id": "data_gap_incident",
+      "window_count": 1,
+      "incident_windows": [
+        {
+          "window_id": "data_gap_incident::2026-04-14T12:00:00Z",
+          "started_at": "2026-04-14T12:00:00Z",
+          "ended_at": "2026-04-14T12:05:00Z",
+          "attribution": "data_gap",
+          "reason_codes": [
+            "DATA_GAP_WINDOW",
+            "MISSING_OBSERVATION_PRESENT",
+            "SNAPSHOT_COVERAGE_INSUFFICIENT"
+          ],
+          "affected_validator_ids": [],
+          "gap_validator_ids": [
+            "validator-a",
+            "validator-b"
+          ],
+          "observation_count": 2,
+          "summary": "Incident window data_gap_incident::2026-04-14T12:00:00Z attributed as data_gap with 2 correlated observations."
+        }
+      ],
+      "window_kind_histogram": {
+        "data_gap": 1
+      }
+    },
+    {
+      "schema_family": "pft.multi_validator_incident_correlation",
+      "schema_version": "1.0",
+      "generated_at": "2026-04-14T10:41:21+00:00",
+      "toolkit_name": "pft-multi-validator-incident-correlation-engine",
+      "toolkit_version": "0.1.0",
+      "run_id": "demo-002",
+      "scenario_id": "network_wide_incident",
+      "window_count": 1,
+      "incident_windows": [
+        {
+          "window_id": "network_wide_incident::2026-04-14T11:00:00Z",
+          "started_at": "2026-04-14T11:00:00Z",
+          "ended_at": "2026-04-14T11:05:00Z",
+          "attribution": "network_wide",
+          "reason_codes": [
+            "BENCHMARK_SIGNAL_PRESENT",
+            "MULTI_NODE_CONCURRENCY_DETECTED",
+            "NETWORK_WIDE_PATTERN_CONFIRMED",
+            "PEER_SIGNAL_PRESENT",
+            "SYNC_SIGNAL_PRESENT"
+          ],
+          "affected_validator_ids": [
+            "validator-a",
+            "validator-b"
+          ],
+          "gap_validator_ids": [],
+          "observation_count": 2,
+          "summary": "Incident window network_wide_incident::2026-04-14T11:00:00Z attributed as network_wide with 2 correlated observations."
+        }
+      ],
+      "window_kind_histogram": {
+        "network_wide": 1
+      }
+    },
+    {
+      "schema_family": "pft.multi_validator_incident_correlation",
+      "schema_version": "1.0",
+      "generated_at": "2026-04-14T10:41:21+00:00",
+      "toolkit_name": "pft-multi-validator-incident-correlation-engine",
+      "toolkit_version": "0.1.0",
+      "run_id": "demo-002",
+      "scenario_id": "node_local_incident",
+      "window_count": 1,
+      "incident_windows": [
+        {
+          "window_id": "node_local_incident::2026-04-14T10:00:00Z",
+          "started_at": "2026-04-14T10:00:00Z",
+          "ended_at": "2026-04-14T10:05:00Z",
+          "attribution": "node_local",
+          "reason_codes": [
+            "BENCHMARK_SIGNAL_PRESENT",
+            "NODE_LOCAL_PATTERN_CONFIRMED",
+            "PEER_SIGNAL_PRESENT",
+            "SINGLE_NODE_CONCENTRATION",
+            "SYNC_SIGNAL_PRESENT"
+          ],
+          "affected_validator_ids": [
+            "validator-a"
+          ],
+          "gap_validator_ids": [],
+          "observation_count": 2,
+          "summary": "Incident window node_local_incident::2026-04-14T10:00:00Z attributed as node_local with 2 correlated observations."
+        }
+      ],
+      "window_kind_histogram": {
+        "node_local": 1
+      }
+    }
+  ]
+}

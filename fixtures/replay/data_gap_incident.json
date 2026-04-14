@@ -1,0 +1,67 @@
+{
+  "schema_family": "pft.multi_validator_incident_correlation",
+  "schema_version": "1.0",
+  "scenario_id": "data_gap_incident",
+  "snapshots": [
+    {
+      "snapshot_id": "data-gap-001",
+      "observed_at": "2026-04-14T12:00:00Z",
+      "validators": [
+        {
+          "validator_id": "validator-a",
+          "data_status": "missing",
+          "health": { "status": "unknown" },
+          "sync": { "is_synced": true, "ledger_lag_seconds": 0.0 },
+          "peers": { "connected": 0 },
+          "benchmark": { "score": 0.0 }
+        },
+        {
+          "validator_id": "validator-b",
+          "data_status": "missing",
+          "health": { "status": "unknown" },
+          "sync": { "is_synced": true, "ledger_lag_seconds": 0.0 },
+          "peers": { "connected": 0 },
+          "benchmark": { "score": 0.0 }
+        },
+        {
+          "validator_id": "validator-c",
+          "data_status": "complete",
+          "health": { "status": "healthy" },
+          "sync": { "is_synced": true, "ledger_lag_seconds": 1.0 },
+          "peers": { "connected": 15 },
+          "benchmark": { "score": 0.95 }
+        }
+      ]
+    },
+    {
+      "snapshot_id": "data-gap-002",
+      "observed_at": "2026-04-14T12:05:00Z",
+      "validators": [
+        {
+          "validator_id": "validator-a",
+          "data_status": "missing",
+          "health": { "status": "unknown" },
+          "sync": { "is_synced": true, "ledger_lag_seconds": 0.0 },
+          "peers": { "connected": 0 },
+          "benchmark": { "score": 0.0 }
+        },
+        {
+          "validator_id": "validator-b",
+          "data_status": "missing",
+          "health": { "status": "unknown" },
+          "sync": { "is_synced": true, "ledger_lag_seconds": 0.0 },
+          "peers": { "connected": 0 },
+          "benchmark": { "score": 0.0 }
+        },
+        {
+          "validator_id": "validator-c",
+          "data_status": "complete",
+          "health": { "status": "healthy" },
+          "sync": { "is_synced": true, "ledger_lag_seconds": 0.0 },
+          "peers": { "connected": 14 },
+          "benchmark": { "score": 0.96 }
+        }
+      ]
+    }
+  ]
+}

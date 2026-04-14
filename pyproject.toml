@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pft-multi-validator-incident-correlation-engine"
+version = "0.1.0"
+description = "Compact public toolkit for cross-node validator incident correlation from replayable snapshot fixtures."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "OpenAI Codex" }
+]
+dependencies = []
+
+[project.scripts]
+pft-incident-correlation = "pft_multi_validator_incident_correlation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
